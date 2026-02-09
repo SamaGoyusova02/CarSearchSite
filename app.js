@@ -25,7 +25,7 @@ let about = ['Lorem ipsum dolor sit amet consectetur adipisicing elit. Quaerat f
 
 function tap(){
     const query = axtar.value.toLowerCase();
-    const index = model.findIndex(model => model.toLocaleLowerCase() .includes(axtar.value))
+    const index = model.findIndex(model => model.toLowerCase().includes(query))
 
       if(index !== -1){
                 result.innerHTML = `Model mövcuddur : ${model[index]}`
